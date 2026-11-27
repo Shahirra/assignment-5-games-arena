@@ -1,4 +1,7 @@
-/* *Fonts */
+/* ============================= */
+/* Fonts */
+/* ============================= */
+
 /* Days One */
 @font-face {
     font-family: "Days One";
@@ -37,6 +40,10 @@
 }
 
 
+/* ============================= */
+/* General */
+/* ============================= */
+
 body {
     font-family: "Chakra Petch", sans-serif;
 }
@@ -48,7 +55,10 @@ h3 {
 }
 
 
-/* *Start Navbar */
+/* ============================= */
+/* Start Navbar */
+/* ============================= */
+
 .game-navbar {
     background-color: #0B0E13;
     border-bottom: 1px solid #252a33;
@@ -110,7 +120,7 @@ h3 {
     transition: 0.3s;
 }
 
-/* The shine */
+/* Shine */
 .shine-btn::before {
     content: "";
     position: absolute;
@@ -123,22 +133,29 @@ h3 {
     transition: 0.5s;
 }
 
-/* Shine movement */
+/* Shine Movement */
 .shine-btn:hover::before {
     left: 150%;
 }
 
-/* Hover color */
+/* Hover Color */
 .shine-btn:hover {
     background-color: #a5d900;
     color: #0b0e13;
 }
 
-/* *End Navbar */
+/* ============================= */
+/* End Navbar */
+/* ============================= */
 
-/* *Start Hero Section */
+
+/* ============================= */
+/* Start Hero Section */
+/* ============================= */
+
 .hero-section {
     padding-top: 180px;
+
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.88),
             rgba(0, 0, 0, 0.88)),
@@ -178,9 +195,11 @@ h3 {
     min-width: 245px;
     padding: 18px 25px;
     border-radius: 10px;
+
     font-family: "Chakra Petch", sans-serif;
     font-size: 18px;
     font-weight: 700;
+
     transition: 0.3s;
 }
 
@@ -233,12 +252,16 @@ h3 {
 .active-players-card {
     bottom: -25px;
     left: -25px;
+
     min-width: 210px;
     min-height: 115px;
+
     padding: 22px 25px;
+
     background-color: #0b0e13;
     border: 1px solid #303744;
     border-radius: 12px;
+
     white-space: nowrap;
     z-index: 2;
 }
@@ -251,8 +274,10 @@ h3 {
 .active-players-card span {
     display: block;
     color: #9ca3af;
+
     font-family: "Chakra Petch", sans-serif;
     font-size: 14px;
+
     margin-bottom: 2px;
 }
 
@@ -262,4 +287,1007 @@ h3 {
     font-size: 22px;
 }
 
-/* *End Hero Section */
+/* ============================= */
+/* End Hero Section */
+/* ============================= */
+
+/* ============================= */
+/* Start Our Games Section */
+/* ============================= */
+
+.games-section {
+    background-color: #0b0e13;
+    color: #fff;
+}
+
+
+/* ============================= */
+/* Section Heading */
+/* ============================= */
+
+.games-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    color: #c5ff00;
+
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.games-label::before,
+.games-label::after {
+    content: "";
+
+    width: 75px;
+    height: 3px;
+
+    background: linear-gradient(to right,
+            transparent,
+            #c5ff00);
+}
+
+.games-label::after {
+    background: linear-gradient(to left,
+            transparent,
+            #c5ff00);
+}
+
+
+/* Section Title */
+
+.games-title {
+    font-family: "Days One", sans-serif;
+    font-size: clamp(32px, 4vw, 60px);
+    color: #fff;
+}
+
+
+/* ============================= */
+/* Games Track */
+/* ============================= */
+
+.games-track {
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+}
+
+.games-track::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Game Card Column */
+
+.game-card-column {
+    scroll-snap-align: start;
+}
+
+
+/* ============================= */
+/* Game Card */
+/* ============================= */
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+
+    border: 2px solid transparent;
+    border-radius: 20px;
+
+    transition: border-color 0.4s ease;
+}
+
+
+/* Game Image */
+
+.game-card img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* ============================= */
+/* Game Overlay */
+/* ============================= */
+
+.game-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 20px;
+
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.08),
+            rgba(0, 0, 0, 0.55));
+
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+
+    overflow: hidden;
+}
+
+
+/* ============================= */
+/* Full Width Bottom Green Glow */
+/* ============================= */
+
+.game-overlay::after {
+    content: "";
+
+    position: absolute;
+
+    left: -5%;
+    bottom: -25px;
+
+    width: 110%;
+    height: 48%;
+
+    background: linear-gradient(
+        to top,
+        rgba(197, 255, 0, 0.85) 0%,
+        rgba(197, 255, 0, 0.65) 25%,
+        rgba(197, 255, 0, 0.35) 55%,
+        rgba(197, 255, 0, 0.12) 80%,
+        transparent 100%
+    );
+
+    filter: blur(18px);
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+/* Keep Content Above Glow */
+
+.game-categories,
+.game-overlay h5 {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ============================= */
+/* Game Categories */
+/* ============================= */
+
+.game-categories span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 5px 10px;
+
+    border-radius: 30px;
+
+    background-color: rgba(11, 14, 19, 0.75);
+    color: #fff;
+
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transform: translateY(-15px);
+    opacity: 0;
+
+    transition: all 0.4s ease;
+}
+
+
+/* Category Icons */
+
+.game-categories span i {
+    color: #c5ff00;
+    font-size: 13px;
+}
+
+
+/* ============================= */
+/* Game Name */
+/* ============================= */
+
+.game-overlay h5 {
+    margin: 0;
+
+    color: #121514;
+
+    font-family: "Days One", sans-serif;
+    font-size: 16px;
+
+    transform: translateY(15px);
+    opacity: 0;
+
+    transition: all 0.4s ease;
+}
+
+
+/* ============================= */
+/* Hover Animation */
+/* ============================= */
+
+.game-card:hover {
+    border-color: #c5ff00;
+}
+
+
+/* Image Zoom */
+
+.game-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* Show Overlay */
+
+.game-card:hover .game-overlay {
+    opacity: 1;
+}
+
+
+/* Categories Animation */
+
+.game-card:hover .game-categories span {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+
+/* Game Name Animation */
+
+.game-card:hover .game-overlay h5 {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+
+/* ============================= */
+/* Games Arrows */
+/* ============================= */
+
+.games-arrow {
+    width: 70px;
+    height: 70px;
+
+    border: 2px solid #303b4d;
+    border-radius: 50%;
+
+    background-color: transparent;
+    color: #9ca3af;
+
+    font-size: 25px;
+
+    transition: 0.3s ease;
+}
+
+.games-arrow:hover {
+    background-color: #c5ff00;
+    border-color: #c5ff00;
+    color: #0b0e13;
+}
+
+
+/* ============================= */
+/* View All Button */
+/* ============================= */
+
+.view-games-btn {
+    padding: 20px 40px;
+
+    border: 2px solid #c5ff00;
+    border-radius: 10px;
+
+    background-color: transparent;
+    color: #c5ff00;
+
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.view-games-btn:hover {
+    background-color: #c5ff00;
+    color: #0b0e13;
+
+    box-shadow: 0 0 20px rgba(197, 255, 0, 0.25);
+}
+
+
+/* ============================= */
+/* End Our Games Section */
+/* ============================= */
+
+/* ================================= */
+/* Start What We Do Section */
+/* ================================= */
+
+.what-we-do-section {
+    background-color: #0b0e13;
+    color: #fff;
+    overflow: hidden;
+}
+
+
+/* ================================= */
+/* Section Heading */
+/* ================================= */
+
+.what-we-do-label {
+    color: #c5ff00;
+
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.what-we-do-label::before,
+.what-we-do-label::after {
+    content: "";
+
+    width: 50px;
+    height: 2px;
+
+    background: linear-gradient(to right,
+            transparent,
+            #c5ff00);
+}
+
+.what-we-do-label::after {
+    background: linear-gradient(to left,
+            transparent,
+            #c5ff00);
+}
+
+
+/* Main Title */
+
+.what-we-do-title {
+    color: #f5f5f5;
+
+    font-family: "Days One", sans-serif;
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.3;
+
+    margin: 0;
+}
+
+.what-we-do-title span {
+    color: #c5ff00;
+}
+
+
+/* ================================= */
+/* Services Grid */
+/* ================================= */
+
+
+/* ================================= */
+/* Service Cards */
+/* ================================= */
+
+.service-card {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 240px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+    padding: 25px;
+
+    background-color: #1a1a1a;
+
+    border: 1px solid #252d38;
+    border-radius: 14px;
+
+    text-align: center;
+
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* ================================= */
+/* Service Card Corner Triangles */
+/* ================================= */
+
+.service-card::before,
+.service-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 36px;
+    height: 36px;
+
+    background-color: #c5ff00;
+
+    opacity: 0;
+
+    transition:
+        opacity 0.35s ease,
+        transform 0.35s ease;
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+
+/* Top Left Triangle */
+
+.service-card::before {
+    top: 20px;
+    left: 20px;
+
+    clip-path: polygon(0 0,
+            100% 0,
+            0 100%);
+
+    transform: scale(0.7);
+    transform-origin: top left;
+}
+
+
+/* Bottom Right Triangle */
+
+.service-card::after {
+    bottom: 20px;
+    right: 20px;
+
+    clip-path: polygon(100% 100%,
+            0 100%,
+            100% 0);
+
+    transform: scale(0.7);
+    transform-origin: bottom right;
+}
+
+
+/* ================================= */
+/* Service Card Hover */
+/* ================================= */
+
+.service-card:hover {
+    border-color: #9bbd28;
+
+    box-shadow:
+        0 0 8px rgba(197, 255, 0, 0.12),
+        inset 0 0 12px rgba(197, 255, 0, 0.025);
+}
+
+
+/* Show Triangles */
+
+.service-card:hover::before,
+.service-card:hover::after {
+    opacity: 1;
+    transform: scale(1);
+}
+
+
+/* ================================= */
+/* Service Icon */
+/* ================================= */
+
+.service-icon {
+    position: relative;
+    z-index: 1;
+
+    width: 53px;
+    height: 53px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #202c3c;
+
+    border-radius: 8px;
+
+    color: #c5ff00;
+    font-size: 21px;
+
+    transition:
+        background-color 0.35s ease,
+        color 0.35s ease;
+}
+
+
+/* Icon Hover */
+
+.service-card:hover .service-icon {
+    background-color: #c5ff00;
+    color: #0b0e13;
+}
+
+
+/* ================================= */
+/* Service Title */
+/* ================================= */
+
+.service-card h3 {
+    position: relative;
+    z-index: 1;
+
+    color: #f5f5f5;
+
+    font-family: "Days One", sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+
+    margin: 0;
+}
+
+
+/* ================================= */
+/* Service Image Cards */
+/* No Hover */
+/* ================================= */
+
+.service-image-card {
+    min-height: 240px;
+    height: 100%;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    background-color: #c5ff00;
+}
+
+.service-image-card img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+    min-height: 240px;
+
+    object-fit: cover;
+}
+
+
+/* ================================= */
+/* Thin Green Glowing Divider */
+/* ================================= */
+
+.services-divider {
+    width: 37%;
+    height: 1px;
+
+    margin: 38px auto 85px;
+
+    background: linear-gradient(to right,
+            transparent,
+            rgba(197, 255, 0, 0.65) 15%,
+            #c5ff00 50%,
+            rgba(197, 255, 0, 0.65) 85%,
+            transparent);
+
+    box-shadow:
+        0 0 5px rgba(197, 255, 0, 0.45),
+        0 0 12px rgba(197, 255, 0, 0.2);
+
+    border: none;
+}
+
+
+/* ================================= */
+/* Start Logo Marquee */
+/* ================================= */
+
+.logo-marquee {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    position: relative;
+    isolation: isolate;
+}
+
+/* ================================= */
+/* Main Oval Green Glow */
+/* ================================= */
+
+.logo-marquee::before {
+    content: "";
+
+    position: absolute;
+
+    width: 90%;
+    height: 380px;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: radial-gradient(ellipse 50% 50% at center,
+            rgba(197, 255, 0, 0.32) 0%,
+            rgba(197, 255, 0, 0.25) 25%,
+            rgba(197, 255, 0, 0.16) 45%,
+            rgba(197, 255, 0, 0.08) 65%,
+            rgba(197, 255, 0, 0.025) 80%,
+            transparent 100%);
+
+    filter: blur(35px);
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+/* ================================= */
+/* Secondary Soft Glow */
+/* ================================= */
+
+.logo-marquee::after {
+    content: "";
+
+    position: absolute;
+
+    width: 75%;
+    height: 280px;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: radial-gradient(ellipse at center,
+            rgba(197, 255, 0, 0.18) 0%,
+            rgba(197, 255, 0, 0.12) 35%,
+            rgba(197, 255, 0, 0.05) 60%,
+            transparent 100%);
+
+    filter: blur(45px);
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+/* ================================= */
+/* Logo Track */
+/* ================================= */
+
+.logo-track {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+
+    width: max-content;
+
+    gap: 0;
+
+    direction: ltr;
+
+    will-change: transform;
+}
+
+
+/* ================================= */
+/* Logo Group */
+/* ================================= */
+
+.logo-group {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    flex-shrink: 0;
+
+    padding-right: 14px;
+}
+
+
+/* ================================= */
+/* Logo Item */
+/* ================================= */
+
+.logo-item {
+    position: relative;
+
+    width: 80px;
+    height: 80px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+}
+
+
+/* Logo Image */
+
+.logo-item img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: inherit;
+}
+
+
+/* ================================= */
+/* Remove Logo Hover */
+/* ================================= */
+
+.logo-item::before,
+.logo-item::after {
+    content: none;
+}
+
+.logo-item:hover {
+    border-color: transparent;
+    box-shadow: none;
+}
+
+
+/* ================================= */
+/* Infinite Marquee Animation */
+/* ================================= */
+
+/* First Row: Moves Left */
+
+.logo-track-left {
+    animation: moveLeft 35s linear infinite;
+}
+
+
+/* Second Row: Moves Right */
+
+.logo-track-right {
+    animation: moveRight 35s linear infinite;
+}
+
+
+/* ================================= */
+/* Keyframes */
+/* ================================= */
+
+@keyframes moveLeft {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-33.333333%);
+    }
+
+}
+
+
+@keyframes moveRight {
+
+    from {
+        transform: translateX(-33.333333%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+
+}
+
+
+/* ================================= */
+/* Responsive Design */
+/* ================================= */
+
+
+/* Tablets */
+
+@media (max-width: 991px) {
+
+    .service-card,
+    .service-image-card {
+        min-height: 220px;
+    }
+
+    .service-image-card img {
+        min-height: 220px;
+    }
+
+    .what-we-do-title {
+        font-size: 34px;
+    }
+
+
+    /* Divider */
+
+    .services-divider {
+        width: 55%;
+        margin-bottom: 70px;
+    }
+
+
+    /* Green Glow */
+
+    .logo-marquee::before {
+        width: 110%;
+        height: 350px;
+    }
+
+    .logo-marquee::after {
+        width: 90%;
+        height: 260px;
+    }
+
+}
+
+
+/* ================================= */
+/* Mobile */
+/* ================================= */
+
+@media (max-width: 575px) {
+
+    /* Heading */
+
+    .what-we-do-title {
+        font-size: 25px;
+    }
+
+    .what-we-do-label {
+        font-size: 12px;
+    }
+
+    .what-we-do-label::before,
+    .what-we-do-label::after {
+        width: 30px;
+    }
+
+
+    /* Service Cards */
+
+    .service-card,
+    .service-image-card {
+        min-height: 165px;
+        border-radius: 10px;
+    }
+
+    .service-card {
+        gap: 10px;
+        padding: 15px 8px;
+    }
+
+
+    /* Corner Triangles */
+
+    .service-card::before,
+    .service-card::after {
+        width: 25px;
+        height: 25px;
+    }
+
+    .service-card::before {
+        top: 12px;
+        left: 12px;
+    }
+
+    .service-card::after {
+        bottom: 12px;
+        right: 12px;
+    }
+
+
+    /* Icons */
+
+    .service-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 17px;
+    }
+
+
+    /* Titles */
+
+    .service-card h3 {
+        font-size: 12px;
+    }
+
+
+    /* Images */
+
+    .service-image-card img {
+        min-height: 165px;
+    }
+
+
+    /* Divider */
+
+    .services-divider {
+        width: 70%;
+        margin: 30px auto 50px;
+    }
+
+
+    /* Logo Marquee */
+
+    .logo-marquee {
+        gap: 10px;
+
+        padding: 35px 0 45px;
+    }
+
+
+    /* Logo Groups */
+
+    .logo-group {
+        gap: 10px;
+        padding-right: 10px;
+    }
+
+
+    /* Logo Items */
+
+    .logo-item {
+        width: 65px;
+        height: 65px;
+    }
+
+
+    /* Green Glow */
+
+    .logo-marquee::before {
+        width: 125%;
+        height: 320px;
+        filter: blur(35px);
+    }
+
+    .logo-marquee::after {
+        width: 100%;
+        height: 240px;
+        filter: blur(40px);
+    }
+
+}
+
+/* ================================= */
+/* End What We Do Section */
+/* ================================= */
