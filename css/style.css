@@ -1,0 +1,265 @@
+/* *Fonts */
+/* Days One */
+@font-face {
+    font-family: "Days One";
+    src: url("../fonts/DaysOne-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Chakra Petch */
+@font-face {
+    font-family: "Chakra Petch";
+    src: url("../fonts/ChakraPetch-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Chakra Petch";
+    src: url("../fonts/ChakraPetch-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Chakra Petch";
+    src: url("../fonts/ChakraPetch-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Chakra Petch";
+    src: url("../fonts/ChakraPetch-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+body {
+    font-family: "Chakra Petch", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Days One", sans-serif;
+}
+
+
+/* *Start Navbar */
+.game-navbar {
+    background-color: #0B0E13;
+    border-bottom: 1px solid #252a33;
+}
+
+.game-navbar .navbar-brand {
+    color: #c5ff00;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.game-navbar .navbar-brand i {
+    font-size: 25px;
+}
+
+.game-navbar .nav-link {
+    color: #e5e5e5;
+    transition: 0.3s;
+}
+
+.game-navbar .nav-link:hover,
+.game-navbar .nav-link.active {
+    color: #c5ff00;
+}
+
+.game-navbar .navbar-toggler {
+    color: white;
+    border: 0;
+    font-size: 28px;
+    box-shadow: none;
+}
+
+.nav-icon-link {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.nav-icon-link:hover {
+    color: #c5ff00;
+}
+
+.sign-in-btn {
+    background-color: #c5ff00;
+    color: #0b0e13;
+    font-weight: 600;
+    border: 1px solid #c5ff00;
+}
+
+.sign-in-btn:hover {
+    background-color: transparent;
+    color: #c5ff00;
+}
+
+.shine-btn {
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* The shine */
+.shine-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: skewX(-25deg);
+    transition: 0.5s;
+}
+
+/* Shine movement */
+.shine-btn:hover::before {
+    left: 150%;
+}
+
+/* Hover color */
+.shine-btn:hover {
+    background-color: #a5d900;
+    color: #0b0e13;
+}
+
+/* *End Navbar */
+
+/* *Start Hero Section */
+.hero-section {
+    padding-top: 180px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.88),
+            rgba(0, 0, 0, 0.88)),
+        url("../images/hero-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #fff;
+}
+
+/* Hero Title */
+.hero-title {
+    font-family: "Days One", sans-serif;
+    font-size: clamp(38px, 4vw, 68px);
+    line-height: 1.35;
+    letter-spacing: -1px;
+}
+
+.hero-title span {
+    display: block;
+    color: #c5ff00;
+}
+
+/* Hero Description */
+.hero-description {
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 18px;
+    line-height: 1.75;
+    color: #d1d5db;
+}
+
+/* Hero Buttons */
+.hero-btn-primary,
+.hero-btn-secondary {
+    min-width: 245px;
+    padding: 18px 25px;
+    border-radius: 10px;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+/* Primary Button */
+.hero-btn-primary {
+    background-color: #c5ff00;
+    color: #0b0e13;
+    border: 2px solid #c5ff00;
+}
+
+.hero-btn-primary:hover {
+    background-color: #a5dc00;
+    color: #0b0e13;
+    border-color: #a5dc00;
+}
+
+/* Secondary Button */
+.hero-btn-secondary {
+    background-color: transparent;
+    color: #c5ff00;
+    border: 2px solid #c5ff00;
+}
+
+.hero-btn-secondary:hover {
+    background-color: #c5ff00;
+    color: #0b0e13;
+    border-color: #c5ff00;
+}
+
+/* Hero Image */
+.hero-image {
+    padding: 5px;
+    border-radius: 20px;
+
+    background: linear-gradient(135deg,
+            #c5ff00,
+            #00ff85,
+            #39e75f);
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.47 / 1;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Active Players Card */
+.active-players-card {
+    bottom: -25px;
+    left: -25px;
+    min-width: 210px;
+    min-height: 115px;
+    padding: 22px 25px;
+    background-color: #0b0e13;
+    border: 1px solid #303744;
+    border-radius: 12px;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.active-players-card i {
+    color: #c5ff00;
+    font-size: 25px;
+}
+
+.active-players-card span {
+    display: block;
+    color: #9ca3af;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.active-players-card h4 {
+    color: #fff;
+    font-family: "Days One", sans-serif;
+    font-size: 22px;
+}
+
+/* *End Hero Section */

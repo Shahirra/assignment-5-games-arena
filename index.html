@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games Website</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <!-- *Font Awesome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- *Bootstrap CSS -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- * Main CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- *Start Navbar -->
+    <nav class="navbar navbar-expand-lg game-navbar fixed-top" id="mainNavbar">
+      <div class="container px-3 px-lg-5">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+          <i class="fa-solid fa-gamepad"></i>
+          <span>GameArena</span>
+        </a>
+
+        <!-- Hamburger Button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <!-- Links -->
+          <ul class="navbar-nav ms-lg-4 me-auto mb-3 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#games">OUR GAMES</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#what-we-do">What We Do</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#team">Our Team</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact Us</a>
+            </li>
+          </ul>
+
+          <!-- Navbar Actions -->
+          <div
+            class="navbar-actions d-flex flex-column flex-lg-row align-items-lg-center gap-3"
+          >
+            <!-- Notifications -->
+            <a href="#" class="nav-icon-link">
+              <i class="fa-regular fa-bell"></i>
+              <span class="d-lg-none">Notifications</span>
+            </a>
+
+            <!-- Messages -->
+            <a href="#" class="nav-icon-link">
+              <i class="fa-regular fa-message"></i>
+              <span class="d-lg-none">Messages</span>
+            </a>
+
+            <!-- Sign In -->
+            <a href="#" class="btn sign-in-btn shine-btn px-4 fw-bold">
+              Sign In
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- *End Navbar -->
+
+    <!-- *Start Hero Section -->
+    <section class="hero-section vh-100" id="home">
+      <div class="container px-5 px-lg-5">
+        <div class="row align-items-center">
+          <!-- Hero Content -->
+          <div class="col-12 col-lg-6 text-center text-lg-start">
+            <!-- Hero Title -->
+            <h1 class="hero-title fw-bold mb-4">
+              THE ULTIMATE
+              <span>GAMING</span>
+              EXPERIENCE
+            </h1>
+
+            <!-- Hero Description -->
+            <p class="hero-description mb-4">
+              Join millions of gamers worldwide in the most competitive eSports
+              tournaments. Experience next-level gaming with cutting-edge
+              technology and endless possibilities.
+            </p>
+
+            <!-- Hero Buttons -->
+            <div
+              class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start align-items-center gap-3"
+            >
+              <a href="#games" class="btn hero-btn-primary shine-btn">
+                Start Gaming Now
+              </a>
+
+              <a href="#tournaments" class="btn hero-btn-secondary shine-btn">
+                Watch Tournaments
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Image -->
+          <div class="col-12 col-lg-6 mt-5 mt-lg-0">
+            <div class="hero-image-wrapper position-relative">
+              <!-- Image with Gradient Border -->
+              <div class="hero-image">
+                <img
+                  src="./images/hero-img.png"
+                  alt="Gaming Setup"
+                  class="img-fluid"
+                />
+              </div>
+
+              <!-- Active Players Card -->
+              <div
+                class="active-players-card position-absolute d-flex align-items-center gap-3"
+              >
+                <i class="fa-solid fa-trophy"></i>
+
+                <div>
+                  <span>Active Players</span>
+                  <h4 class="mb-0">2.5M+</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- *End Hero Section -->
+
+    <!-- *Bootstrap JS -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
